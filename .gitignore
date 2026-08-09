@@ -1,0 +1,13 @@
+# Local secrets and environment overrides (keep the safe template tracked).
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+logs/*.log
+data/raw/*.json
+models/*.joblib
+.DS_Store

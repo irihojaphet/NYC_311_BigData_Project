@@ -1,0 +1,12 @@
+NYC 311 Big Data Project automated test result
+Validation date: 2026-08-08
+
+Command:
+pytest -q
+
+Result:
+..............                                                           [100%]
+14 passed
+
+Run the same command on your machine and take a terminal screenshot for the
+final report evidence.

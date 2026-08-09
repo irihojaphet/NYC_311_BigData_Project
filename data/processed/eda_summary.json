@@ -1,0 +1,15 @@
+{
+  "row_count": 6000,
+  "column_count": 22,
+  "duplicate_request_ids": 0,
+  "total_missing_values": 114,
+  "median_resolution_hours": 1.52,
+  "mean_resolution_hours": 98.48,
+  "resolution_99th_percentile_hours": 2865.9,
+  "top_borough": "BROOKLYN",
+  "top_borough_request_count": 1727,
+  "top_complaint_type": "NOISE - RESIDENTIAL",
+  "peak_month_number": 1,
+  "fastest_median_borough": "STATEN ISLAND",
+  "slowest_median_borough": "BRONX"
+}

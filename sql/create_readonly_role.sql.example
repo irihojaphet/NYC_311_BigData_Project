@@ -1,0 +1,9 @@
+-- Run this as the database owner after replacing the placeholder password.
+-- Use the resulting connection string only in the deployed Streamlit app.
+
+CREATE ROLE nyc311_assistant LOGIN PASSWORD 'REPLACE_WITH_A_LONG_RANDOM_PASSWORD';
+GRANT CONNECT ON DATABASE neondb TO nyc311_assistant;
+GRANT USAGE ON SCHEMA public TO nyc311_assistant;
+GRANT SELECT ON vw_311_analytics TO nyc311_assistant;
+ALTER ROLE nyc311_assistant SET default_transaction_read_only = on;
+ALTER ROLE nyc311_assistant SET statement_timeout = '5s';

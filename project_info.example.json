@@ -1,0 +1,10 @@
+{
+  "student_name": "ADD YOUR FULL NAME",
+  "student_id": "ADD YOUR STUDENT ID",
+  "course": "Introduction to Big Data",
+  "institution": "Adventist University of Central Africa",
+  "tableau_public_url": "ADD AFTER PUBLISHING",
+  "streamlit_url": "ADD AFTER DEPLOYING",
+  "github_url": "ADD AFTER PUSHING",
+  "report_note": "Generated from the included real 2025 API validation sample. Replace submission fields and add authenticated PostgreSQL/Tableau screenshots before final submission."
+}

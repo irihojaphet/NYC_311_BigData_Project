@@ -1,0 +1,58 @@
+{
+  "training_rows": 4996,
+  "test_rows": 1000,
+  "split_method": "chronological; final two months used for testing when available",
+  "target_transform": "log1p during training; predictions returned to hours with expm1",
+  "best_model": "Random Forest",
+  "best_test_mae": 104.4302,
+  "best_test_rmse": 450.9815,
+  "best_test_r2": 0.3163,
+  "model_comparison": [
+    {
+      "model": "Random Forest",
+      "train_mae": 43.8517,
+      "train_rmse": 295.9576,
+      "train_r2": 0.5697,
+      "test_mae": 104.4302,
+      "test_rmse": 450.9815,
+      "test_r2": 0.3163,
+      "r2_gap": 0.2535
+    },
+    {
+      "model": "Ridge Regression",
+      "train_mae": 66.2749,
+      "train_rmse": 405.6528,
+      "train_r2": 0.1917,
+      "test_mae": 109.51,
+      "test_rmse": 497.9207,
+      "test_r2": 0.1665,
+      "r2_gap": 0.0251
+    }
+  ],
+  "overfitting_check": [
+    {
+      "max_depth": "5",
+      "train_r2": 0.1475,
+      "test_r2": 0.11,
+      "r2_gap": 0.0375,
+      "train_rmse": 416.5765,
+      "test_rmse": 514.5151
+    },
+    {
+      "max_depth": "10",
+      "train_r2": 0.5268,
+      "test_r2": 0.3174,
+      "r2_gap": 0.2095,
+      "train_rmse": 310.3606,
+      "test_rmse": 450.6223
+    },
+    {
+      "max_depth": "None",
+      "train_r2": 0.64,
+      "test_r2": 0.333,
+      "r2_gap": 0.307,
+      "train_rmse": 270.714,
+      "test_rmse": 445.4295
+    }
+  ]
+}
